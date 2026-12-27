@@ -1,0 +1,223 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>《醫方淵源考》（京都大學富士川文庫 RB00001126，寫本） / Ihō engenkō — A Japanese Manuscript on the Origins of Medical Formulas</title>
+        <editor>Chu, Chen-Yu</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Chu, Chen-Yu</publisher>
+        <date>2026-12-27</date>
+        <availability>
+          <p>CC BY 4.0 for editorial contributions only.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>『医方淵源考』（京都大学附属図書館所蔵）を翻刻・編集。 https://rmda.kulib.kyoto-u.ac.jp/item/rb00001126 喜多村栲窓（直寛）著</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <ab>
+        <pb n="001" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p1"/>
+        <lb n="001R01"/>
+        <seg type="column" xml:id="u001R01">丹霞叢書</seg>
+        <lb n="001R02"/>
+        <seg type="column" xml:id="u001R02">医方淵源考</seg>
+        <pb n="002" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p2"/>
+        <pb n="003" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p3"/>
+        <pb n="004" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p4"/>
+        <lb n="004L01"/>
+        <seg type="column" xml:id="u004L01">醫方淵源考</seg>
+        <lb n="004L02"/>
+        <seg type="column" xml:id="u004L02">喜多村直寛士栗述</seg>
+        <lb n="004L03"/>
+        <seg type="column" xml:id="u004L03">按内經ニ藥方數種アリ史記倉公傳ニ一二方ヲ</seg>
+        <lb n="004L04"/>
+        <seg type="column" xml:id="u004L04">載セタレ𪜈詳ナラス班固カ漢書埶文志ニ經方</seg>
+        <lb n="004L05"/>
+        <seg type="column" xml:id="u004L05">十一家二百七十四卷ト云ヘリ是ヲ醫方ノ權輿</seg>
+        <lb n="004L06"/>
+        <seg type="column" xml:id="u004L06">ト爲ヘシ〔案古昔單ニ方ト云ハ醫方ナリ靈樞約｜方猶約囊扁鵲傳中庶子喜方者トアリ〕</seg>
+        <lb n="004L07"/>
+        <seg type="column" xml:id="u004L07">又〔漢ノ時ニ禁方アリ扁鵲傳我有禁方孔安國孝｜經傳序比於禁方此一家秘禁ノ方ナリ此ニ對〔〆〕〕</seg>
+        <lb n="004L08"/>
+        <seg type="column" xml:id="u004L08">〔天下ノ經方ト｜云義ナランカ〕然レ𪜈其書今皆亡佚〆傳ラス張</seg>
+        <lb n="004L09"/>
+        <seg type="column" xml:id="u004L09">仲景傷寒論序ニ勤求古訓博採衆方ト云トキハ</seg>
+        <lb n="004L10"/>
+        <seg type="column" xml:id="u004L10">張子ノ書經方ノ遺ルタヿ疑ナシ魏晋以下六朝</seg>
+        <pb n="005" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p5"/>
+        <lb n="005R01"/>
+        <seg type="column" xml:id="u005R01">隋唐ノ方書世ニ存スルモノ太タ稀ナリ今千金</seg>
+        <lb n="005R02"/>
+        <seg type="column" xml:id="u005R02">外臺及我邦ノ醫心方ニ引ク所ヲ以考ルニ銖兩</seg>
+        <lb n="005R03"/>
+        <seg type="column" xml:id="u005R03">炮製并煮服ノ法ニ至マテ皆張子ノ書ト文ヲ同</seg>
+        <lb n="005R04"/>
+        <seg type="column" xml:id="u005R04">〆每方詳悉ナラスト云ヿナシ是唐以上ノ方書</seg>
+        <lb n="005R05"/>
+        <seg type="column" xml:id="u005R05">ハ古ノ經方ニ出タルヲ徴スルニ足レリサレハ</seg>
+        <lb n="005R06"/>
+        <seg type="column" xml:id="u005R06">仲景ノ書ヨリ唐代ノ方書マテヲ經方ト稱スル</seg>
+        <lb n="005R07"/>
+        <seg type="column" xml:id="u005R07">モ可ナランカ〔古方ト云ハ古ノ經方ト云ヘキヲ｜略シタル辭ナリ經方ノ外ニ古方〕</seg>
+        <lb n="005R08"/>
+        <seg type="column" xml:id="u005R08">〔ナシト知ルヘシ又千金方ニ十味ヨリ二三十味｜ニ至ル方アリ烏頭附子礬石鍾乳ノ類ヲ酒ニ服〕</seg>
+        <lb n="005R09"/>
+        <seg type="column" xml:id="u005R09">〔スル方アリ此等ハ皆道家ニ出タル方ニテ必シ｜モ試驗ノ方ニモ非ス悉經方トハ云カタシ要ス〕</seg>
+        <lb n="005R10"/>
+        <seg type="column" xml:id="u005R10">〔ルニ學者ノ採擇ニアルナリ漢埶文志ニ方技ヲ｜四種ニ分テ醫經經方房中神仙トスレ𪜈醫經經〕</seg>
+        <lb n="005R11"/>
+        <seg type="column" xml:id="u005R11">〔方ト房中神仙トハ截然ト〆別ナレハ其方法モ｜自異ナルヲ漢以來多ク混同スルナリ〕又外臺許</seg>
+        <lb n="005L01"/>
+        <seg type="column" xml:id="u005L01">〔仁則ノ論說ハ善ケレ𪜈予思作何何湯ト｜云ハ後來自己製方ノ俑ヲ作スト云ヘシ〕宋ノ太</seg>
+        <lb n="005L02"/>
+        <seg type="column" xml:id="u005L02">平聖惠方ニ至テ分量炮炙ノ法ヲ悉ク改正シテ</seg>
+        <lb n="005L03"/>
+        <seg type="column" xml:id="u005L03">一兩ヲ以十錢トナシ湯藥ヲ變〆煮散トナシタ</seg>
+        <lb n="005L04"/>
+        <seg type="column" xml:id="u005L04">リ〔煮散ノ法ハ唐末五代ヨリノ弊習ナルヿヲ龐｜安時カ總病論ニ云ヘリ聖惠ハ宋初ニ成タレ〕</seg>
+        <lb n="005L05"/>
+        <seg type="column" xml:id="u005L05">〔ハ五代ノ衰亂ヨリ〆古ノ方書多散佚〆傳ラス｜因テ天下ノ醫流ニ詔〆藥方ヲ録上ナサシム當〕</seg>
+        <lb n="005L06"/>
+        <seg type="column" xml:id="u005L06">〔時廣聚博採ヲ要トシ一一晋唐以上｜ノ經方ニ照シ考ルヿヲ得サルナリ〕故ニ萬方一</seg>
+        <lb n="005L07"/>
+        <seg type="column" xml:id="u005L07">律ニ〆經方ノ面目ヲ一新シタリ此醫方ノ一大</seg>
+        <lb n="005L08"/>
+        <seg type="column" xml:id="u005L08">變ニシテ其後和劑局方聖濟總録皆此法ニ原ケ</seg>
+        <lb n="005L09"/>
+        <seg type="column" xml:id="u005L09">リ〔聖濟總録ハ鴻博ノ書ナレ𪜈首卷ニ運氣ヲ擧｜ケ素問ノ病名ニ就テ方ヲ設ルハ頗金元以下〕</seg>
+        <lb n="005L10"/>
+        <seg type="column" xml:id="u005L10">〔醫人ノ俑｜ヲ作ナリ〕聖惠方ハ太宗ノ勅撰ニテ天下ノ醫流</seg>
+        <lb n="005L11"/>
+        <seg type="column" xml:id="u005L11">ニ頒行シタル書ナレハ宋代ノ醫師ハ皆此ヲ以</seg>
+        <pb n="006" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p6"/>
+        <lb n="006R01"/>
+        <seg type="column" xml:id="u006R01">テ圭臬ト爲サヽルヿヲ得ス許叔微龐安時郭白</seg>
+        <lb n="006R02"/>
+        <seg type="column" xml:id="u006R02">雲等ノ名醫ト云𪜈聖惠ノ藩籬ヲ脱スルヿナシ</seg>
+        <lb n="006R03"/>
+        <seg type="column" xml:id="u006R03">嚴用和陳無擇輩ノ方書モ皆聖惠ヲ根據ト〆自</seg>
+        <lb n="006R04"/>
+        <seg type="column" xml:id="u006R04">己ノ試驗ヲ録シタルナリ元明清ニ至テ各少ツ</seg>
+        <lb n="006R05"/>
+        <seg type="column" xml:id="u006R05">ツノ沿革ハアレ𪜈此製ヲ通行シタレハ經方ノ</seg>
+        <lb n="006R06"/>
+        <seg type="column" xml:id="u006R06">學ハ唐世ニテ絶タリト知ヘシ清ノ徐靈胎尤怡</seg>
+        <lb n="006R07"/>
+        <seg type="column" xml:id="u006R07">ナソハ古方ヲ唱レトモ時習ハ免レカタシトス</seg>
+        <lb n="006R08"/>
+        <seg type="column" xml:id="u006R08">茲ニ金元以降張潔古李東垣朱丹溪出テヨリ宋</seg>
+        <lb n="006R09"/>
+        <seg type="column" xml:id="u006R09">儒ノ理學ニ原キテ別ニ一家ノ見ヲ開テ内經ハ</seg>
+        <lb n="006R10"/>
+        <seg type="column" xml:id="u006R10">五運六氣ヲ主張シ本草ハ引經報使ヲ專用〆我</seg>
+        <lb n="006R11"/>
+        <seg type="column" xml:id="u006R11">ヨリ古ヲ爲シテ自ラ藥方ヲ立ルナリ此又醫方</seg>
+        <lb n="006L01"/>
+        <seg type="column" xml:id="u006L01">ノ一大變ニシテ明ノ孫一奎清ノ葉天士ノ輩皆</seg>
+        <lb n="006L02"/>
+        <seg type="column" xml:id="u006L02">此窠臼ヲ出サルナリサレハ金元以還ノ醫ハ聖</seg>
+        <lb n="006L03"/>
+        <seg type="column" xml:id="u006L03">惠ノ學ニ入ラサレハ則李朱ノ流トナルナリ總</seg>
+        <lb n="006L04"/>
+        <seg type="column" xml:id="u006L04">テ之ヲ論スレハ唐以上ノ醫方ハ房中神仙ヲ除</seg>
+        <lb n="006L05"/>
+        <seg type="column" xml:id="u006L05">クノ外ハ經方ナリ趙宋以下ハ古方ヲ時世ノ節</seg>
+        <lb n="006L06"/>
+        <seg type="column" xml:id="u006L06">度ニ變通スルハ聖惠ノ學ナリ自ラ方法ヲ立ル</seg>
+        <lb n="006L07"/>
+        <seg type="column" xml:id="u006L07">ハ李朱ノ流ナリ古來天下ノ醫方ノ沿革此三大</seg>
+        <lb n="006L08"/>
+        <seg type="column" xml:id="u006L08">端ニ過ス世人醫書ノ宋人校正ヲ經テ宋ノ醫學</seg>
+        <lb n="006L09"/>
+        <seg type="column" xml:id="u006L09">タルヿハ明ニ知レ𪜈經方ノ宋ヨリ一大變〆宋</seg>
+        <lb n="006L10"/>
+        <seg type="column" xml:id="u006L10">ノ醫方タルヿヲ知モノナシ因テ愚管ノ得ル所</seg>
+        <lb n="006L11"/>
+        <seg type="column" xml:id="u006L11">ヲ述テ博雅ニ質ス</seg>
+        <pb n="007" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p7"/>
+        <lb n="007R01"/>
+        <seg type="column" xml:id="u007R01">サテ本邦ノ醫方ハ上世ノヿハ詳ナラス大同延</seg>
+        <lb n="007R02"/>
+        <seg type="column" xml:id="u007R02">喜ノ間ハ隋唐以上ノ經方ニテ治療シタルヿ丹</seg>
+        <lb n="007R03"/>
+        <seg type="column" xml:id="u007R03">波康頼醫心方所引ニテ知ヘシ鎌倉以後足利ノ</seg>
+        <lb n="007R04"/>
+        <seg type="column" xml:id="u007R04">中比ニ至テハ宋人ノ方書多ク來リタレハ聖惠</seg>
+        <lb n="007R05"/>
+        <seg type="column" xml:id="u007R05">以後煮散ノ方ニテ療治シタルナリ梶原性全カ</seg>
+        <lb n="007R06"/>
+        <seg type="column" xml:id="u007R06">萬安方頓醫抄等ニテ知ヘシ天正文禄ノ比ヨリ</seg>
+        <lb n="007R07"/>
+        <seg type="column" xml:id="u007R07">李朱ノ學傳リタレハ天下ノ醫流悉ク此教ニ歸</seg>
+        <lb n="007R08"/>
+        <seg type="column" xml:id="u007R08">シタリ元禄享保以後儒家復古ノ學ヲ唱テヨリ</seg>
+        <lb n="007R09"/>
+        <seg type="column" xml:id="u007R09">醫家モ古方トテ多ク張子ノ方ヲ用タリ其間ニ</seg>
+        <lb n="007R10"/>
+        <seg type="column" xml:id="u007R10">ハ千金外臺ノ方ヲ用テ治療シタルモアレ𪜈遂</seg>
+        <lb n="007R11"/>
+        <seg type="column" xml:id="u007R11">ニ古ノ經方ニハ非ス其後宋以上ヲ古方トナシ</seg>
+        <lb n="007L01"/>
+        <seg type="column" xml:id="u007L01">元明以下ヲ後世方ト爲セ𪜈大ナル誤ナリ今ハ</seg>
+        <lb n="007L02"/>
+        <seg type="column" xml:id="u007L02">漢唐ヨリ明清マテヲ折衷シテ其善ナル方法ヲ</seg>
+        <lb n="007L03"/>
+        <seg type="column" xml:id="u007L03">用ユルヿニナリタレ𪜈夫ニテハ醫學ノ流派分</seg>
+        <lb n="007L04"/>
+        <seg type="column" xml:id="u007L04">タス一身ニ主宰スル所ナキユヘ無根ノ學トナ</seg>
+        <lb n="007L05"/>
+        <seg type="column" xml:id="u007L05">ルナリ凡經方ハ分量炮製煮服ノ法ニ至テ一毫</seg>
+        <lb n="007L06"/>
+        <seg type="column" xml:id="u007L06">モ私スルヿヲ得サルナリ宋ノ聖惠ノ方トテモ</seg>
+        <lb n="007L07"/>
+        <seg type="column" xml:id="u007L07">一代ノ製度アレハ其法ヲ越ルヿヲ得ス李朱ノ</seg>
+        <lb n="007L08"/>
+        <seg type="column" xml:id="u007L08">學ハ自我〆古ヲ爲ヿナレハ其方法ノ如モ時ニ</seg>
+        <lb n="007L09"/>
+        <seg type="column" xml:id="u007L09">因テ斟酌スルモ可ナラン然レ𪜈何レノ學ニテ</seg>
+        <lb n="007L10"/>
+        <seg type="column" xml:id="u007L10">モ軒岐ノ正脈ニ溯ント欲セサルハナシ譬ハ浮</seg>
+        <lb n="007L11"/>
+        <seg type="column" xml:id="u007L11">屠氏ノ八宗ニ分ツモ何レモ釋迦ノ宗旨ヲ逐サ</seg>
+        <pb n="008" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p8"/>
+        <lb n="008R01"/>
+        <seg type="column" xml:id="u008R01">ル無カ如シサレ𪜈八宗ヲ總統〆其善ナル所ノ</seg>
+        <lb n="008R02"/>
+        <seg type="column" xml:id="u008R02">ミヲ學ントセハ其法派立ス傳燈ハ失フヘキナ</seg>
+        <lb n="008R03"/>
+        <seg type="column" xml:id="u008R03">リ當時ノ醫流モ又如此ク古今ニ醫流ノ三大端</seg>
+        <lb n="008R04"/>
+        <seg type="column" xml:id="u008R04">アルヿヲ覺悟〆自己ノ心志ヲ定ムヘキナリ方</seg>
+        <lb n="008R05"/>
+        <seg type="column" xml:id="u008R05">今幸ニ唐代ノ方書モ數部ヲ傳ヘ醫心方モ世ニ</seg>
+        <lb n="008R06"/>
+        <seg type="column" xml:id="u008R06">顯レタルヿナレハ先ハ晋唐以上ノ經方ニ原テ</seg>
+        <lb n="008R07"/>
+        <seg type="column" xml:id="u008R07">學問治術ノ根本ヲ立テ其餘ハ博學約取ノ聖語</seg>
+        <lb n="008R08"/>
+        <seg type="column" xml:id="u008R08">ノ如キモ可ナランカ然𪜈聖惠ノ學ニ本ツクモ</seg>
+        <lb n="008R09"/>
+        <seg type="column" xml:id="u008R09">李朱ノ流ヲ學モ志ノ〖趣〗ク所ハ同シヿナリ只當</seg>
+        <lb n="008R10"/>
+        <seg type="column" xml:id="u008R10">時ノ如クナランニハ茫乎ト〆不繫ノ舟ノ如ク</seg>
+        <lb n="008R11"/>
+        <seg type="column" xml:id="u008R11">歸着スル所ナシ如是ニテハ醫道ノ本旨ヲ生涯</seg>
+        <lb n="008L01"/>
+        <seg type="column" xml:id="u008L01">得ルヿ能サルナリ因テ愚陋ヲ省ミス古來醫方</seg>
+        <lb n="008L02"/>
+        <seg type="column" xml:id="u008L02">ノ端緒ヲ辨別〆同學ノ子弟ニ告クト云</seg>
+        <lb n="008L03"/>
+        <seg type="column" xml:id="u008L03">安政三年丙辰正月望喜多村直寛士栗識于經方</seg>
+        <lb n="008L04"/>
+        <seg type="column" xml:id="u008L04">樓中</seg>
+        <pb n="009" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p9"/>
+        <pb n="010" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p10"/>
+        <pb n="011" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001126/canvas/p11"/>
+      </ab>
+    </body>
+  </text>
+</TEI>

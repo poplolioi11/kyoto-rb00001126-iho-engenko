@@ -1,0 +1,44 @@
+{
+ "cff-version": "1.2.0",
+ "message": "Please cite this version of the dataset.",
+ "type": "dataset",
+ "authors": [
+  {
+   "family-names": "Chu",
+   "given-names": "Chen-Yu",
+   "orcid": "https://orcid.org/0009-0003-9738-6914"
+  }
+ ],
+ "title": "《醫方淵源考》（京都大學富士川文庫 RB00001126，寫本） / Ihō engenkō — A Japanese Manuscript on the Origins of Medical Formulas",
+ "version": "0.2.0",
+ "date-released": "2026-12-27",
+ "license": "CC-BY-4.0",
+ "repository-code": "https://github.com/poplolioi11/kyoto-rb00001126-iho-engenko",
+ "url": "https://github.com/poplolioi11/kyoto-rb00001126-iho-engenko/releases/tag/v0.2.0",
+ "keywords": [
+  "醫學史",
+  "History of Medicine",
+  "日本醫學史",
+  "History of Japanese medicine",
+  "富士川文庫",
+  "Fujikawa Collection",
+  "京都大學",
+  "Kyoto University",
+  "醫方淵源考",
+  "Ihō engenkō",
+  "數位人文",
+  "Digital humanities",
+  "文獻學",
+  "Textual scholarship",
+  "喜多村直寛",
+  "丹霞叢書",
+  "醫方史",
+  "History of medical formulas",
+  "寫本",
+  "Manuscripts",
+  "片假名",
+  "Katakana",
+  "雙行夾註",
+  "Interlinear notes"
+ ]
+}
